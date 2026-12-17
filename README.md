@@ -87,7 +87,6 @@ ESP32-DS1302-Driver/
 │   ├── DS1302_driver.c
 │   ├── main.c
 │   └── CMakeLists.txt
-├── CMakeLists.txt
 ├── platformio.ini
 ├── test_results.txt
 ├── .gitignore
