@@ -59,3 +59,22 @@ Raw Reg 0x81: 0x27
 
 
 
+test 6 with clock format:
+
+    // ds1302_writeReg(0x80, 0x00); // write to start oscillator 
+    // ds1302_writeReg(0x82, 0x41); // Set minutes to 0
+    // ds1302_writeReg(0x84, 0x17); // Set hours to 12 (24-hour format)
+
+Current Time: 17:41:12
+Current Time: 17:41:13
+Current Time: 17:41:14
+Current Time: 17:41:15
+Current Time: 17:41:16
+Current Time: 17:41:17
+Current Time: 17:41:18
+Current Time: 17:41:19
+
+
+
+
+
